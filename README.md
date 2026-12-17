@@ -16,10 +16,10 @@
 
 <!--START_SECTION:activity-->
 
-1. ❌ Closed PR [#1](https://github.com/aabuhijleh/abed-tools/pull/1) in [aabuhijleh/abed-tools](https://github.com/aabuhijleh/abed-tools)
-2. ❌ Closed PR [#36](https://github.com/aabuhijleh/abed-hub/pull/36) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
-3. 💪 Opened PR [#1](https://github.com/aabuhijleh/abed-tools/pull/1) in [aabuhijleh/abed-tools](https://github.com/aabuhijleh/abed-tools)
-4. 💪 Opened PR [#36](https://github.com/aabuhijleh/abed-hub/pull/36) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
-5. 🎉 Merged PR [#35](https://github.com/aabuhijleh/abed-hub/pull/35) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
+1. 🎉 Merged PR [#37](https://github.com/aabuhijleh/abed-hub/pull/37) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
+2. 💪 Opened PR [#37](https://github.com/aabuhijleh/abed-hub/pull/37) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
+3. ❌ Closed PR [#1](https://github.com/aabuhijleh/abed-tools/pull/1) in [aabuhijleh/abed-tools](https://github.com/aabuhijleh/abed-tools)
+4. ❌ Closed PR [#36](https://github.com/aabuhijleh/abed-hub/pull/36) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
+5. 💪 Opened PR [#1](https://github.com/aabuhijleh/abed-tools/pull/1) in [aabuhijleh/abed-tools](https://github.com/aabuhijleh/abed-tools)
 
 <!--END_SECTION:activity-->
