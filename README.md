@@ -2,7 +2,7 @@
 
 <p align="center"><img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="400" height="300" /></p>
 
-<p align="center">I'm an enthusiastic and experienced full-stack developer. Let’s build something great together!</p>
+<p align="center">I'm an enthusiastic and experienced full-stack developer. I used to write code, but now robots do it for me.</p>
 
 ## 🔭 Current Tech Stack
 
@@ -12,7 +12,8 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./icons/tanstack-dark.svg" />
     <img src="./icons/tanstack-light.svg" alt="TanStack" title="TanStack" height="48" />
-  </picture>
+  </picture>&nbsp;&nbsp;
+  <img src="./icons/claude-code.svg" alt="Claude Code" title="Claude Code" height="48" />
 </p>
 
 ## ⚡ Recent Github Activity
