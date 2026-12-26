@@ -6,11 +6,14 @@
 
 ## 🔭 Current Tech Stack
 
-![tech](https://go-skill-icons.vercel.app/api/icons?i=typescript,bun,tanstack)
-
-## 📈 Statistics
-
-[![aabuhijleh's Stack Overflow stats](./stackoverflow.svg)](https://stackoverflow.com/users/9698583/aabuhijleh)
+<p>
+  <img src="./icons/typescript.svg" alt="TypeScript" title="TypeScript" height="48" />&nbsp;&nbsp;
+  <img src="./icons/bun.svg" alt="Bun" title="Bun" height="48" />&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./icons/tanstack-dark.svg" />
+    <img src="./icons/tanstack-light.svg" alt="TanStack" title="TanStack" height="48" />
+  </picture>
+</p>
 
 ## ⚡ Recent Github Activity
 
@@ -23,3 +26,7 @@
 5. 🎉 Merged PR [#35](https://github.com/aabuhijleh/abed-hub/pull/35) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
 
 <!--END_SECTION:activity-->
+
+## 💾 Remember This?
+
+[![Stack Overflow is not responding: aabuhijleh's stats in a Windows 95 dialog](./stackoverflow.svg)](https://stackoverflow.com/users/9698583/aabuhijleh)
