@@ -20,11 +20,11 @@
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#37](https://github.com/aabuhijleh/abed-hub/pull/37) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
-2. 💪 Opened PR [#37](https://github.com/aabuhijleh/abed-hub/pull/37) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
-3. ❌ Closed PR [#36](https://github.com/aabuhijleh/abed-hub/pull/36) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
-4. 💪 Opened PR [#36](https://github.com/aabuhijleh/abed-hub/pull/36) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
-5. 🎉 Merged PR [#35](https://github.com/aabuhijleh/abed-hub/pull/35) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
+1. 💪 Opened PR [#3](https://github.com/aabuhijleh/chat-studio/pull/3) in [aabuhijleh/chat-studio](https://github.com/aabuhijleh/chat-studio)
+2. 🎉 Merged PR [#1](https://github.com/aabuhijleh/chat-studio/pull/1) in [aabuhijleh/chat-studio](https://github.com/aabuhijleh/chat-studio)
+3. 💪 Opened PR [#1](https://github.com/aabuhijleh/chat-studio/pull/1) in [aabuhijleh/chat-studio](https://github.com/aabuhijleh/chat-studio)
+4. 🎉 Merged PR [#37](https://github.com/aabuhijleh/abed-hub/pull/37) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
+5. 💪 Opened PR [#37](https://github.com/aabuhijleh/abed-hub/pull/37) in [aabuhijleh/abed-hub](https://github.com/aabuhijleh/abed-hub)
 
 <!--END_SECTION:activity-->
 
